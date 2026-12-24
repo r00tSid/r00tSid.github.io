@@ -1,78 +1,81 @@
-# 🚀 Sidhanta Palei | Portfolio Website
+# 🛡️ r00tSid — Sidhanta Palei
 
-Welcome to my personal portfolio website! This site is a showcase of my journey as a **Security Researcher**, including my achievements, notable projects, and contact details. It’s built with HTML, CSS, and JavaScript and is fully responsive.
+> Offensive security. Responsible disclosure. Relentless curiosity.
 
-## 🔍 About Me
+A terminal-native portfolio — the kind you actually want to click around.
+Dark, fast, and built on **vanilla HTML / CSS / JavaScript** with zero build
+step, zero trackers and zero dependencies — except for fonts.
 
-I'm **Sidhanta Palei** (aka **r00tSid**), a passionate ethical hacker and security researcher with a proven record of responsibly disclosing impactful vulnerabilities.
-
-Notable disclosures:
-
-* ✅ **NASA** – Exposed Zotero API key (write access)
-* ✅ **Delhi Government** – CVE-level bug in Trade & Taxes Portal
-* ✅ **Cloudflare** – Private package confusion (NPM)
-
-I’m focused on **offensive security**, bug bounty automation, and building tools that scale vulnerability detection. I actively hunt for bugs across public and private programs, using real-world tactics like:
-
-* Finding secrets in deleted GitHub files and unreachable blobs
-* Analyzing cloud misconfigurations
-* Testing APIs, CORS policies, and DoS attack surfaces
+**Live:** [r00tsid.github.io](https://r00tsid.github.io/)
 
 ---
 
-## 🏆 Achievements
+## ✨ What's inside
 
-* 🛰️ **NASA**: Unauthorized write access to Zotero group via leaked API key
-* 🏛️ **Delhi Govt**: Reported CVE-level issue in trade portal, acknowledged by NCIIPC
-* ☁️ **Cloudflare**: Package confusion in a private NPM module, detailed PoC submitted
+- **Boot sequence** — a skippable `ACCESS GRANTED` intro with a progress bar
+- **Interactive terminal** — `help`, `whoami`, `nmap`, `theme`, `matrix`, `hack`,
+  `sudo hire-me`, history, tab-completion — everything runs in your browser
+- **Matrix rain + CRT scanlines** — a parallax-ish canvas background with a
+  live animation and four switchable themes (`green`, `amber`, `ice`, `blood`)
+- **Disclosure log** — 8 acknowledged disclosures (NASA, Cloudflare, Microsoft,
+  Samsung, Inditex Group, Yuga Labs, Elisa OYJ, Government of India) with
+  category filters
+- **Projects** — PACO (dependency confusion), Sub-Enum (CT/DNS recon),
+  MSINTERFACE Toolkit — with live GitHub stats
+- **Custom reticle cursor**, custom scrollbars, animated counters, scramble
+  headings, typewriter roles, HUD rails, scroll progress bar, mobile drawer
+- **Contact form** — wired to Formspree with progressive enhancement
+  (works without JS too)
+- **Konami easter egg** — ↑↑↓↓←→←→BA grants you access to anything
 
----
+## 📁 Structure
 
-## 🛠️ Projects
+```
+├── index.html          # single page (all sections)
+├── style.css           # tokens, themes, layout, components, responsive
+├── script.js           # everything interactive, no dependencies
+├── 404.html            # dash/not-found page
+├── image.jpeg          # operator portrait (duotone treatment)
+├── paco.png            # PACO screenshot
+├── sub-enum.png        # Sub-Enum screenshot
+├── logo.ico            # site favicon
+├── portfolio-1.png     # README preview
+├── assets/
+│   └── Sidhanta_Palei_Resume.pdf
+└── .nojekyll           # so Pages serves everything as-is
+```
 
-### [🔎 PACO – Package Confuser](https://github.com/r00tSid/PACO-Package-Confuser)
+## 🛠️ Stack
 
-Chrome extension to detect dependency confusion risks in GitHub repositories.
+- **Vanilla HTML/CSS/JS** — no frameworks, no build tooling
+- **JetBrains Mono** — the only font, self-hosted via Google Fonts CDN
+- **Formspree** — contact form delivery (progressive enhancement)
+- **GitHub Pages** — hosting
 
-### [🌐 Sub-Enum](https://github.com/r00tSid/Sub-Enum)
+## 🧑‍💻 The operator
 
-Python tool for subdomain enumeration using crt.sh and DNS lookups.
+**Sidhanta Palei** (aka **r00tSid**) — Security Researcher & Bug Bounty Hunter
 
----
+- ✅ NASA — exposed Zotero API key → unauthorized write access (resolved)
+- ✅ Government of India — CVE-level flaw in the Delhi Trade & Taxes portal (NCIIPC acknowledgment)
+- ✅ Cloudflare — private npm package confusion, $975+ in supply-chain bounties (detailed PoC)
+- ✅ Microsoft — supply-chain/dependency confusion (acknowledged)
+- ✅ Samsung, Inditex Group, Yuga Labs, Elisa OYJ — coordinated disclosures
+- 🛰️ $975+ in bounties · **Top 6%** on TryHackMe (9M+ users, 60+ labs)
 
-## 📫 Contact Me
+## 📫 Contact
 
-Want to collaborate or report a bug? Reach out via:
-
-* 📧 Email: [sidhant0703@email.com](mailto:sidhant0703@email.com)
-* 💼 [LinkedIn](https://www.linkedin.com/in/sidhanta-palei-58791323b/)
-* 🐙 [GitHub](https://github.com/r00tSid)
-* 🐦 [Twitter](https://twitter.com/r00tSid)
-
----
-
-## 🌐 Live Preview
-
-> [Preview](https://r00tsid.github.io/)
-
----
-
-## 📁 Tech Stack
-
-* HTML5
-* CSS3
-* JavaScript
-* Boxicons
-* Formspree (for contact form handling)
+- 📧 [sidhant0703@gmail.com](mailto:sidhant0703@gmail.com)
+- 💼 [LinkedIn](https://www.linkedin.com/in/sidhanta-palei-58791323b)
+- 🐙 [GitHub](https://github.com/r00tSid)
+- 🐦 [X / Twitter](https://x.com/r00tSid)
 
 ---
 
 ## 📸 Preview
 
-![screenshot](portfolio-1.png) <!-- Replace with actual hosted image URL if deployed -->
-
----
+![r00tSid portfolio preview](portfolio-1.png)
 
 ## 📄 License
 
-This project is open-source and free to use under the [MIT License](LICENSE).
+MIT — see [LICENSE](LICENSE). Content belongs to Sidhanta Palei.
